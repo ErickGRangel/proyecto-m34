@@ -69,12 +69,17 @@
   cursor: pointer;
   box-shadow: $box-shadow;
   transition: all 0.3s ease;
+  z-index: 10;
+  display: flex; /* Centering the icon */
+  align-items: center;
+  justify-content: center;
   
   &:hover {
     transform: scale(1.1);
   }
   
   &.is-favorite {
+    color: red; /* Make the heart red when favorite */
     animation: heartbeat 0.3s ease;
   }
 }

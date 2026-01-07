@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import { FaHeart, FaRegHeart } from 'react-icons/fa';
+
 import { addFavorite, removeFavorite } from '../redux/favoritesSlice';
 import './CountryCard.scss';
 
@@ -42,7 +43,7 @@ function CountryCard({ country }) {
       <button 
         className={`favorite-btn ${isFavorite ? 'is-favorite' : ''}`}
         onClick={handleFavoriteClick}
-        aria-label={isFavorite ? "Remover de favoritos" : "Agregar a favoritos"}
+        title={isFavorite ? "Remover de favoritos" : "Agregar a favoritos"}
       >
         {isFavorite ? <FaHeart /> : <FaRegHeart />}
       </button>

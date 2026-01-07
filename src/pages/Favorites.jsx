@@ -1,5 +1,5 @@
 import { useSelector, useDispatch } from 'react-redux';
-import { FaHeart, FaTrash, FaSadTear, FaRegHeart } from 'react-icons/fa';
+import { FaTrash } from 'react-icons/fa';
 import { clearFavorites } from '../redux/favoritesSlice';
 import CountryCard from '../components/CountryCard';
 import './Favorites.scss';
@@ -17,7 +17,7 @@ function Favorites() {
   return (
     <div className="favorites">
       <div className="favorites-header">
-        <h1 className="page-title">Mis Países Favoritos <FaHeart className="title-icon" /></h1>
+        <h1 className="page-title">Mis Países Favoritos</h1>
         {favorites.length > 0 && (
           <button onClick={handleClearAll} className="btn btn-danger">
             <FaTrash className="btn-icon" /> Limpiar todos
@@ -27,8 +27,8 @@ function Favorites() {
 
       {favorites.length === 0 ? (
         <div className="empty-favorites">
-          <p>No tienes países favoritos aún <FaSadTear className="icon" /></p>
-          <p>Explora países y agrégalos a tus favoritos haciendo click en el corazón <FaRegHeart className="icon" /></p>
+          <p>No tienes países favoritos aún</p>
+          <p>Explora países y agrégalos a tus favoritos haciendo click en el botón de agregar</p>
         </div>
       ) : (
         <>

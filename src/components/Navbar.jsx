@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { FaGlobe, FaHeart } from 'react-icons/fa';
+import { FaGlobe } from 'react-icons/fa';
 import './Navbar.scss';
 
 function Navbar() {
@@ -7,7 +7,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-logo">
-           <FaGlobe className="icon" /> Paises del Mundo
+          Paises del Mundo
         </Link>
         <ul className="navbar-menu">
           <li>
@@ -17,7 +17,7 @@ function Navbar() {
           </li>
           <li>
             <Link to="/favorites" className="navbar-link">
-              <FaHeart className="icon" /> Favoritos
+              Favoritos
             </Link>
           </li>
         </ul>
