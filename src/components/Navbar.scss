@@ -1,0 +1,68 @@
+@import '../styles/variables.scss';
+
+.navbar {
+  background-color: $bg-secondary;
+  padding: 0;
+  box-shadow: $box-shadow;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid $border-color;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: $spacing-md $spacing-lg;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  
+  &:hover {
+    opacity: 0.8;
+  }
+
+  .icon {
+    margin-right: 8px;
+  }
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  align-items: flex-end;
+  gap: $spacing-lg;
+}
+
+.navbar-link {
+  color: $text-color;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 8px 16px;
+  border-radius: $border-radius;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background-color: $primary-color;
+    color: white;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+  
+  .navbar-menu {
+    width: 100%;
+    justify-content: center;
+  }
+}

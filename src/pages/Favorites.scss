@@ -1,0 +1,98 @@
+@import '../styles/variables.scss';
+
+.favorites {
+  padding: $spacing-lg 0;
+}
+
+.favorites-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $spacing-xl;
+
+  .title-icon {
+    color: $danger-color;
+    margin-left: 10px;
+    vertical-align: middle;
+  }
+
+  .btn-icon {
+    margin-right: 8px;
+  }
+}
+
+.page-title {
+  font-size: 32px;
+  color: $text-color;
+}
+
+.empty-favorites {
+  background-color: $card-bg;
+  padding: $spacing-xl * 2;
+  border-radius: $border-radius;
+  text-align: center;
+  box-shadow: $box-shadow;
+  border: 1px solid $border-color;
+  
+  p {
+    font-size: 18px;
+    margin: $spacing-md 0;
+    color: $text-secondary;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+    .icon {
+      font-size: 24px;
+      color: $primary-color;
+    }
+    
+    &:first-child {
+      font-size: 24px;
+      margin-bottom: $spacing-lg;
+      color: $text-color;
+      
+      .icon {
+        color: $primary-color;
+      }
+    }
+  }
+}
+
+.favorites-count {
+  background-color: $primary-color;
+  color: white;
+  padding: $spacing-md;
+  border-radius: $border-radius;
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: $spacing-lg;
+  font-weight: 500;
+}
+
+.countries-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: $spacing-lg;
+}
+
+@media (max-width: 768px) {
+  .favorites-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $spacing-md;
+  }
+  
+  .page-title {
+    font-size: 24px;
+  }
+  
+  .btn-danger {
+    width: 100%;
+  }
+  
+  .countries-grid {
+    grid-template-columns: 1fr;
+  }
+}

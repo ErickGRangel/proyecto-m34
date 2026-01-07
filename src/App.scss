@@ -1,0 +1,13 @@
+@import './styles/variables.scss';
+
+.app {
+  min-height: 100vh;
+  background-color: $bg-color;
+  color: $text-color;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
